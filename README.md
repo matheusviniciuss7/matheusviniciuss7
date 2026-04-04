@@ -5,8 +5,8 @@
 
  ## 🧸 sᴏʙʀᴇ ᴍɪᴍ:
  - 🎓 Formando: Engenharia de Software
- - 📚 Estudando: Python, MySql e Banco de dados
  - 🛠️ Habilidades: HTML, CSS e JavaScript
+ - 📚 Estudando: Python, MySql e Banco de dados
  - 🌎 Idiomas: Português(Nativo), Inglês e Espanhol (B2)
  
  ## 💻 ᴛᴇᴄɴᴏʟᴏɢɪᴀs ᴇ ғᴇʀʀᴀᴍᴇɴᴛᴀs:
