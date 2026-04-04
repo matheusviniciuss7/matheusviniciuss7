@@ -29,14 +29,13 @@
 
 <div align=center>
   
-<a align="center"> ![snake gif](https://github.com/matheusviniciuss7/matheusviniciuss7.git/')</a>
+<a align="center"> ![Snake animation](https://github.com/matheusviniciuss7/matheusviniciuss7.git/')</a>
 
 </div>
 
 ##
 
-
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>
+<div align="center"><br>
+<p align="centre"><b>Visitors Count</b></p>
 <p align="center"><img align="center" src="https://profile-counter.glitch.me/{matheusviniciuss7}/count.svg" /></p>
 <br></div>
