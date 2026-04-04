@@ -29,7 +29,7 @@
 
 <div align=center>
   
-<a align="center"> 1[snake gif)(https://github.com/matheusviniciuss7/matheusviniciuss7/blob/output/github-contribution-grid-snake.svg)</a>
+<a align="center"> ![snake gif)(https://github.com/matheusviniciuss7/matheusviniciuss7/blob/output/github-contribution-grid-snake.svg)</a>
 
 </div>
 
@@ -38,5 +38,5 @@
 
 <div align="center">
 <br><p align="centre"><b>Visitors Count</b></p>
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/(matheusviniciuss7)/count.svg" /></p>
+<p align="center"><img align="center" src="https://profile-counter.glitch.me/{matheusviniciuss7}/count.svg" /></p>
 <br></div>
