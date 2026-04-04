@@ -24,18 +24,3 @@
 
  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](matheus01vini@gmail.com)
  [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheusviniciuss/)
-
-##
-
-<div align=center>
-  
-<a align="center"> ![Snake animation](https://github.com/matheusviniciuss7/matheusviniciuss7.git/')</a>
-
-</div>
-
-##
-
-<div align="center"><br>
-<p align="centre"><b>Visitors Count</b></p>
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{matheusviniciuss7}/count.svg" /></p>
-<br></div>
