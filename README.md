@@ -29,7 +29,7 @@
 
 <div align=center>
   
-<a align="center"> ![snake gif](https://github.com/matheusviniciuss7/matheusviniciuss7/blob/output/github-contribution-grid-snake.svg)</a>
+<a align="center"> ![snake gif](https://github.com/matheusviniciuss7/matheusviniciuss7.git/')</a>
 
 </div>
 
