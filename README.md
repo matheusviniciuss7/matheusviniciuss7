@@ -1,6 +1,8 @@
 <div>
   <img height="60cm" src="https://readme-typing-svg.herokuapp.com?font=&pause=1000&color=D5D6CE&width=435&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Matheus!"><br>
   <img height="35cm" src="https://readme-typing-svg.herokuapp.com?font=&pause=1000&color=D5D6CE&width=435&lines=Hello%2C+my+name+is+Matheus!"><br>
+  <img height="35cm" src="https://readme-typing-svg.herokuapp.com?font=&pause=1000&color=D5D6CE&width=435&lines=Hola%2C+me+llamo+Matheus!"><br>
+  
 </div>  
 
  ## 🧸 sᴏʙʀᴇ ᴍɪᴍ:
